@@ -1,0 +1,17 @@
+C:\Projects\SignaMama\backend\SignaMama.Infrastructure\bin\Debug\net8.0\SignaMama.Infrastructure.deps.json
+C:\Projects\SignaMama\backend\SignaMama.Infrastructure\bin\Debug\net8.0\SignaMama.Infrastructure.runtimeconfig.json
+C:\Projects\SignaMama\backend\SignaMama.Infrastructure\bin\Debug\net8.0\SignaMama.Infrastructure.dll
+C:\Projects\SignaMama\backend\SignaMama.Infrastructure\bin\Debug\net8.0\SignaMama.Infrastructure.pdb
+C:\Projects\SignaMama\backend\SignaMama.Infrastructure\bin\Debug\net8.0\SignaMama.Core.dll
+C:\Projects\SignaMama\backend\SignaMama.Infrastructure\bin\Debug\net8.0\SignaMama.Core.pdb
+C:\Projects\SignaMama\backend\SignaMama.Infrastructure\obj\Debug\net8.0\SignaMama.Infrastructure.csproj.AssemblyReference.cache
+C:\Projects\SignaMama\backend\SignaMama.Infrastructure\obj\Debug\net8.0\SignaMama.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\SignaMama\backend\SignaMama.Infrastructure\obj\Debug\net8.0\SignaMama.Infrastructure.AssemblyInfoInputs.cache
+C:\Projects\SignaMama\backend\SignaMama.Infrastructure\obj\Debug\net8.0\SignaMama.Infrastructure.AssemblyInfo.cs
+C:\Projects\SignaMama\backend\SignaMama.Infrastructure\obj\Debug\net8.0\SignaMama.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Projects\SignaMama\backend\SignaMama.Infrastructure\obj\Debug\net8.0\SignaMam.E15DD2FF.Up2Date
+C:\Projects\SignaMama\backend\SignaMama.Infrastructure\obj\Debug\net8.0\SignaMama.Infrastructure.dll
+C:\Projects\SignaMama\backend\SignaMama.Infrastructure\obj\Debug\net8.0\refint\SignaMama.Infrastructure.dll
+C:\Projects\SignaMama\backend\SignaMama.Infrastructure\obj\Debug\net8.0\SignaMama.Infrastructure.pdb
+C:\Projects\SignaMama\backend\SignaMama.Infrastructure\obj\Debug\net8.0\SignaMama.Infrastructure.genruntimeconfig.cache
+C:\Projects\SignaMama\backend\SignaMama.Infrastructure\obj\Debug\net8.0\ref\SignaMama.Infrastructure.dll

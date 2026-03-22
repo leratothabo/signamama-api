@@ -1,0 +1,12 @@
+C:\Projects\SignaMama\backend\SignaMama.Core\bin\Debug\net8.0\SignaMama.Core.deps.json
+C:\Projects\SignaMama\backend\SignaMama.Core\bin\Debug\net8.0\SignaMama.Core.dll
+C:\Projects\SignaMama\backend\SignaMama.Core\bin\Debug\net8.0\SignaMama.Core.pdb
+C:\Projects\SignaMama\backend\SignaMama.Core\obj\Debug\net8.0\SignaMama.Core.csproj.AssemblyReference.cache
+C:\Projects\SignaMama\backend\SignaMama.Core\obj\Debug\net8.0\SignaMama.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\SignaMama\backend\SignaMama.Core\obj\Debug\net8.0\SignaMama.Core.AssemblyInfoInputs.cache
+C:\Projects\SignaMama\backend\SignaMama.Core\obj\Debug\net8.0\SignaMama.Core.AssemblyInfo.cs
+C:\Projects\SignaMama\backend\SignaMama.Core\obj\Debug\net8.0\SignaMama.Core.csproj.CoreCompileInputs.cache
+C:\Projects\SignaMama\backend\SignaMama.Core\obj\Debug\net8.0\SignaMama.Core.dll
+C:\Projects\SignaMama\backend\SignaMama.Core\obj\Debug\net8.0\refint\SignaMama.Core.dll
+C:\Projects\SignaMama\backend\SignaMama.Core\obj\Debug\net8.0\SignaMama.Core.pdb
+C:\Projects\SignaMama\backend\SignaMama.Core\obj\Debug\net8.0\ref\SignaMama.Core.dll

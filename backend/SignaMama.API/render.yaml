@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: signamama-api
+    runtime: dotnet
+    buildCommand: dotnet publish -c Release -o ./publish
+    startCommand: ./publish/SignaMama.API
+    envVars:
+      - key: ASPNETCORE_ENVIRONMENT
+        value: Production
+      - key: ASPNETCORE_URLS
+        value: http://0.0.0.0:10000
+    plan: free
